@@ -8,7 +8,7 @@
 
 /* Fundo da página */
 body {
-    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    background: linear-gradient(135deg, #b60000, #a71717);
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -45,7 +45,7 @@ input[type="number"] {
 
 /* Botões */
 button {
-    background-color: #023e8a;
+    background-color: #c06933;
     color: white;
     border: none;
     padding: 10px 20px;
@@ -57,7 +57,7 @@ button {
 }
 
 button:hover {
-    background-color: #10cd26;
+    background-color: #ffffff;
     color: #023e8a;
 }
 
